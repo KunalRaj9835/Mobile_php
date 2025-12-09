@@ -1,0 +1,1404 @@
+@media only screen and (min-width: 1000px) and (max-width: 1180px){
+
+.container {
+	width: 1000px;
+	margin: auto;
+}
+}
+@media only screen and (min-width: 768px) and (max-width: 999px){
+.container {
+	width: 747px;
+	margin: auto;
+}
+
+.logo {
+	width: 40%;
+}
+.menu_main {
+	width: 60%;
+}
+
+.menu_main_full {
+	width: 75%;
+}
+.menu_rlinks {
+	width: 25%;
+}
+}
+
+@media only screen and (min-width: 640px) and (max-width: 767px){
+
+.container {
+	width: 590px;
+	margin: auto;
+}
+
+.logo {
+	width: 40%;
+}
+.menu_main {
+	width: 60%;
+}
+
+.menu_main_full {
+	width: 75%;
+}
+
+.menu_rlinks {
+	width: 25%;
+}
+.left_bar {  display: none;}
+
+.right-bar {height: 50px; width: calc(100% );}
+
+.header-cta ul{margin-bottom:0px;}
+
+.header-cta ul li {   width: 50%;    float: left; padding:0px; margin:0px;}
+
+.header-cta ul li + li{  padding-left:15px;}
+
+.call-box strong a {   font-size: 12px;    letter-spacing: 0.3px;}
+
+.header-cta .call-box .icon img {  width: 22px; max-width:unset;}
+
+.call-box .text {  margin-left: 12px;}
+
+.call-box span { font-size: 12px;  line-height: 18px;}
+
+.top_nav {  width: 100%;  height: 50px;     overflow: hidden;}
+
+.right-bar::before {  border-top: 50px solid #df0003; border-right: 50px solid transparent;}
+
+.right-bar::after {  height: 50px;}
+
+.slidermar {
+    margin-top: 106px;
+}
+
+.ms-view, .ms-mask-frame, .ms-slide, .ms-view img{ height:200px !important; object-fit:cover; object-position:top left; }
+
+.ms-view img{ margin-top:0 !important; }
+
+.header .container{width:  100%;}
+
+.header .service-text-box{display:none !important;}
+
+/*================home=======================================*/
+
+.service-section {   margin-top: 40px; }
+
+.sevice-title {  width: 100%;    margin-right: 0%;}
+
+.service-title-text { width: 100%;}
+
+.service-box { width: 100%; margin-right: 0%; margin-bottom: 20px;    padding: 20px 20px;}
+
+.sevice-title h2 { font-size: 1.523rem;  line-height: 2.2rem; margin-bottom:8px;}
+
+.service-innerbox .icon { width: 85px;   height: 85px;  float: left; margin-right: 15px;}
+
+.service-innerbox p {  width: 100%;   float: left; margin-top: 10px; line-height: 26px;  font-size: 1em;}
+
+/*=====*/
+
+.cta-section {  margin-top: 20px;    padding:30px 0px;}
+
+.cta-left {  width: 100%;}
+
+.cta-right {  width: 100%;}
+
+.cta-block {    flex-wrap: wrap;}
+
+.cta-section h2.call-no {  font-size: 32px;   line-height: 42px; margin-top: 20px;}
+
+.cta-section h3 {   font-size: 24px;    line-height: 38px;}
+/*==========*/
+
+.business-section {  padding: 60px 0px 30px;}
+
+.business-section-left {width: 100%; margin-right:0px;}
+
+.business-section-right {width: 100%;     margin-top: 30px;}
+
+.business-title h2 {font-size: 1.5rem; line-height: 2.1rem; margin-bottom:10px;}
+
+.business-title p {   line-height: 26px;font-size: 1em;}
+
+.business-title {  margin-bottom: 0px;}
+
+.accordion-business #accordion .panel-title > a {   padding: 20px 0px 3px 30px;}
+
+.accordion-business #accordion .panel-body p { font-size: 1em; line-height: 26px;}
+
+.business-item { margin-bottom: 20px;}
+
+.business-item-inner {   width: 100%;padding: 15px 15px;}
+
+.business-item .icon {  width: 58px;height: 58px;   margin-right: 10px;}
+
+.business-item h3 {  font-size: 1.1rem;  line-height: 1.7rem;  margin-bottom: 6px;  }
+
+.business-item .icon img {  width: 36px;}
+
+.business-card-content p {  line-height: 26px;font-size: 1em;}
+
+.business-item:nth-child(2n) .business-item-inner {  margin-left: 0%;}
+
+/*=====================*/
+
+.ourprojects-section {   padding: 40px 0px;}
+
+.ourprojects-title { width: 100%;}
+
+.ourprojects-title { width: 100%; margin-bottom: 10px;}
+
+.ourprojects-title-row {width: 100%;flex-wrap: wrap; margin-bottom: 20px;}
+
+.ourprojects-title h2 {  font-size: 1.5rem;  line-height: 2.2rem;}
+
+.ourprojects-section .slider-arrow {float: right;    text-align: right; width:100%;}
+
+/*=============*/
+
+.testimonial-sec {  padding: 50px 0px;}
+
+.testimonial-title-row {width: 100%;}
+
+.testimonial-title h2 { font-size: 2rem;    line-height: 2.8rem;}
+
+.testimonial-block { margin-top: 30px;}
+
+.slick-prev {   left: 15px !important;}
+
+.slick-next {   right: 15px  !important;}
+
+.testi-item {  padding: 30px 20px; min-height: unset !important; }
+
+
+/*============================*/
+.counter-block { flex-wrap: wrap;}
+
+.counter-section-left {  width: 100%;  padding: 22px 22px;     text-align: center;}
+
+.counter-section-right { width: 100%;}
+
+.counter-box { width: 33.333%;   padding: 35px 10px;}
+
+.counter-section-left:after {
+    position: absolute;
+    content: "";
+    left: 99%;
+    top: 0px;
+    background: #8f8f91;
+    width: 100%;
+    height: 100%;
+}
+
+.counter-section-left h3 {   line-height: 36px; font-weight: 400;   font-size: 22px;}
+
+.counter-box .counter {    font-size: 1.3em;}
+
+.counter-box h3 .plus {  font-size: 1em;}
+
+.counter-box h4 {  font-size: 0.9em;line-height: 22px;}
+
+.counter-box .details:before {  top: 48%;   left: 95%;}
+
+/*===================================*/
+
+.home-clients {  margin-top: 40px;   margin-bottom: 40px;}
+
+.ourclients-title-row {  width: 100%;}
+
+.ourclients-title h2 { font-size: 1.5rem;   line-height: 2.1rem;margin-top: 8px;    margin-bottom: 10px;}
+
+p {
+    font: 1em 'Roboto', sans-serif;}
+    
+.ourclients-block {   margin-top: 20px;}
+
+.ourclients-box {  width: 50%; padding:15px; border-right: 1px solid #eee !important;   border-bottom: 1px solid #eee  !important;}
+
+
+/*==========footer==============================*/
+
+.footer-area {  padding-top: 35px;}
+
+.footer-1 { width: 100%; margin-right: 0%;}
+.footer-2 { width: 100%; margin-right: 0%;}
+.footer-3 { width: 100%; margin-right: 0%;}
+.footer-4 { width: 100%; margin-right: 0%;}
+
+.footer-area .widget-title {padding-bottom: 10px;    margin-bottom: 15px; font-size: 20px;}
+
+.social-style-one { margin-top:10px;}
+
+.footer-area .widget {   margin-bottom: 30px;}
+
+.footer-2 li{ width: 50%; float:left;}
+
+.footer-3 li{ width: 50%; float:left;}
+
+.footer-area a, .footer-area p {margin-bottom: 0.7rem;}
+
+.footer-area .widget_contact_info li .content b, .footer-area .widget_contact_info li .content b a {
+    opacity: 1;
+    font-size: 14px;
+    font-weight: 400;
+}
+.footer-area .widget_contact_info li .icon {
+    font-size: 18px;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+}
+/*===========pages==============*/
+.page-banner {  margin-top: 112px;}
+
+.page-banner .banner-text {   padding: 26px 0px;}
+
+.page-banner h1 {  font-size: 1.8em;margin-bottom: 5px;}
+
+.page-banner p {font-size: 12px;}
+
+.innar-page {   margin-top: 40px;}
+
+.innar-page p {  font-size: 1em;line-height: 28px;}
+
+.aboutpage-sec1 .aboutpage-left {width: 100%;    margin-right: 0%; margin-bottom:20px;}
+
+.aboutpage-sec1 .aboutpage-right {  width: 100%;}
+
+.aboutpage-sec1 .image-box .exp-box { width: 130px;    padding: 15px 25px 15px 20px;}
+
+.aboutpage-sec1 .image-box .exp-box .title {line-height:10px;}
+
+.aboutpage-sec1 .image-box .exp-box span {   font-size: 14px;   line-height: 10px;}
+
+.about-why-section {padding: 35px 0px; margin-top: 40px;}
+
+.about-why-title h2 {  font-size: 1.6rem;   line-height: 2rem; margin-bottom:10px;}
+
+.about-why-title .arrowList li {width: 100%;float: left;}
+
+.arrowList ul li {   font-size: 1em; line-height: 26px;     padding-top: 6px;}
+
+.about-why-item {  margin-bottom: 22px;  width: 100%;    margin-right: 0%; }
+
+
+.about-why-title h5 {margin-bottom:5px;}
+
+.about-vision-mission {    margin-top: 30px;}
+
+.vision-mission-box .icon {  width: 60px;  height: 60px;    margin-right: 12px;}
+
+.vision-mission-box .icon img { width: 36px;}
+
+.text-vision-mission {  width: 83%;}
+
+.vision-mission-box {  margin-bottom: 15px;}
+
+.vision-mission-box:last-child {  margin-bottom: 0px;}
+
+
+/*=====*/
+.servicepage2-sec1 .service-left {  width: 100%;    margin-right: 0%;}
+
+.servicepage2-sec1 .service-right {  width: 100%;}
+
+.servicepage2-sec1 { margin-top: 0px;}
+
+.servicepage2-sec1 .servicetop-text h3 span {   font-size: 20px;    line-height: 31px; margin-bottom:12px;}
+
+.servicepage2-sec1 .servicetop-text h3 { font-size: 18px;   line-height: 30px; margin-bottom:0px;}
+
+
+.whypage-section {  padding: 40px 0 40px;   margin-top: 40px;}
+
+.sec-title h2 {  font-size: 36px;  line-height: 48px;}
+
+.sec-title { margin-bottom: 20px;}
+
+.whypage-section .image-column .inner-column {    padding-right: 0px;}
+
+.whypage-section h3 {  font-size: 28px;   line-height: 45px; margin-top: 15px;    margin-bottom: 32px;}
+
+.whypage-section h3 span {   font-size: 30px;}
+
+.accordion-why .panel-title {   padding: 5px 0px 10px 15px;}
+
+.accordion-why #accordion .panel-title > a {    padding: 6px 0px 6px 30px;}
+
+.accordion-why #accordion .panel-body p {  font-size: 1em;}
+
+.accordion-why .panel-default {    margin-bottom: 12px;}
+
+.whypage-shape-1 img{ width:70%;}
+
+.whypage-shape-2 {
+    position: absolute;
+    top: -130px;
+    left: 139px;
+    width: 3px;
+    height: 500px;
+    background-color: #ff4f47;
+    z-index: 2;
+    transform: rotate(45deg);
+}
+
+.whypage-shape-3 {
+    position: absolute;
+    top: -50px;
+    left: 179px;
+    width: 3px;
+    height: 332px;
+    background-color: #ff4f47;
+    z-index: 2;
+    transform: rotate(45deg);
+}
+
+.servicepage2-sec3 {padding: 40px 0px 40px;}
+
+.servicepage2-sec3 h2 {   font-size: 28px;    line-height: 38px; word-spacing:unset;}
+
+.service-title-box { margin-bottom: 18px; }
+
+.servicepage2-sec3-single {   padding: 11px 20px 20px;}
+
+.servicepage2-sec3-single h3 {   font-size: 18px;   margin-top: 10px;}
+
+.full-box-text { padding: 0px 25px;  margin-top: 20px;}
+
+.full-box-text h6 {  font-size: 16px;  line-height: 29px;  padding: 12px 20px;}
+
+.servicepage2-sec4-left {   padding: 30px 34px; width:100%;}
+
+.servicepage2-sec4-right-text {    display: none;}
+
+.servicepage2-sec4 { margin-top: 112px;}
+
+.servicepage2-sec3 .col-lg-4 {   margin-bottom: 20px;}
+
+.logo-portfolio-block {  margin-bottom: 20px;}
+
+/*==========*/
+.grid-item {width: 100%;}
+
+.grid {
+    text-align: center;
+}
+/*=======*/
+.headline-career {   margin-top: 20px;}
+
+.headline-career h3 {  font-size: 28px;   margin-bottom: 30px;}
+
+.career-box {  width: 100%;    margin-right: 0%; min-height: 135px;}
+
+.job-title { font-size: 16px;}
+
+.job-details a { font-size: 15px;}
+
+.job-details a i { font-size: 18px;}
+
+.career-portfolio {  margin-top: 40px;}
+
+/*=================*/
+
+.clients-box {    width: 49%;    margin-right: 2%;    margin-bottom: 15px;}
+
+.clients-box:nth-child(2n+2) { margin-right:0px;}
+
+/*======*/
+
+.blog-section-left { width: 100%;    margin-right: 0%;}
+
+.blogpage-top {  padding: 40px 0 20px;}
+
+.blog-section-left-box {padding: 14px;}
+
+.blog-section-left-box h3 {  font-size: 18px;    margin-bottom: 10px;}
+
+.blog-bottom .blog-cmt, .blog-bottom .blog-rm {  min-width: 46%;}
+
+.blog-bottom .blog-share ul li {margin-right: 9px;    font-size: 17px;}
+
+.blog-half-box-1 { width: 100%;   margin-right: 0%;}
+
+.blog-half-box-2 { width: 100%;   margin-right: 0%;}
+
+
+.blog-section-right { width: 100%;    margin-left: 0%;}
+
+/*=================*/
+
+.contact-bg h1 {  font-size: 26px;    padding-top: 40px;    margin-bottom: 8px;}
+
+.contact-bg h6 {  font-size: 15px;    line-height: 26px;    padding-bottom: 15px; width: 100%;}
+
+.contact-info-block-two .inner-box {    width: 100%;}
+.pb-28 {
+    padding-bottom: 4px !important;
+}
+
+.conatact-section {  padding: 40px 0px;}
+
+.ttm-col-bgcolor-yes { padding: 25px 25px 30px; margin-bottom:35px;}
+
+.layer-content h3 {   font-size: 30px;   line-height: 39px;    margin-bottom: 30px;}
+
+.ttm-contactform_transparent span.text-input {    margin-bottom: 12px;}
+
+.contact-w-h {   height: 240px;}
+}
+
+@media only screen and (min-width: 480px) and (max-width: 639px){
+/* columns */
+.one_half, .one_third, .one_fourth, .two_third, .three_fourth, .one_fifth, .onecol_forty, .onecol_sixty, .onecol_thirtyfive,
+.one_half_less, .one_third_less, .one_fourth_less, .two_third_less, .three_fourth_less, .one_fifth_less, .onecol_forty_less, .onecol_sixty_less, .onecol_thirtyfive_less {
+	position: relative;
+	margin-right: 0%;
+	float: left;
+}
+.one_full,
+.one_half,
+.one_third,
+.one_fourth,
+.one_fifth,
+.two_third,
+.three_fourth,
+.onecol_forty,
+.onecol_sixty,
+.onecol_thirtyfive,
+.one_full_less,
+.one_half_less,
+.one_third_less,
+.one_fourth_less,
+.one_fifth_less,
+.two_third_less,
+.three_fourth_less,
+.onecol_forty_less,
+.onecol_sixty_less,
+.onecol_thirtyfive_less {
+	width: 100%;
+	margin-bottom: 50px;
+}
+.last {
+	margin-right: 0 !important;
+	margin-bottom: 0 !important;
+}
+
+.container {
+	width: 440px;
+	margin: auto;
+}
+
+.logo {
+	width: 100%;
+}
+.menu_main {
+	width: 100%;
+}
+
+.menu_main_full {
+	width: 65%;
+}
+.menu_main_full.three {
+	width: 100%;
+}
+
+.menu_rlinks {
+	width: 35%;
+}
+.menu_rlinks .mrbut {
+	padding-right: 10px;
+	padding-left: 10px;
+}
+
+.menu_main.rslinks {
+	width: 75%;
+}
+.left_bar {  display: none;}
+
+.right-bar {height: 50px; width: calc(100% );}
+
+.header-cta ul{margin-bottom:0px;}
+
+.header-cta ul li {   width: 50%;    float: left; padding:0px; margin:0px;}
+
+.header-cta ul li + li{  padding-left:15px;}
+
+.call-box strong a {   font-size: 12px;    letter-spacing: 0.3px;}
+
+.header-cta .call-box .icon img {  width: 22px; max-width:unset;}
+
+.call-box .text {  margin-left: 12px;}
+
+.call-box span { font-size: 12px;  line-height: 18px;}
+
+.top_nav {  width: 100%;  height: 50px;     overflow: hidden;}
+
+.right-bar::before {  border-top: 50px solid #df0003; border-right: 50px solid transparent;}
+
+.right-bar::after {  height: 50px;}
+
+.slidermar {
+    margin-top: 106px;
+}
+
+.ms-view, .ms-mask-frame, .ms-slide, .ms-view img{ height:200px !important; object-fit:cover; object-position:top left; }
+
+.ms-view img{ margin-top:0 !important; }
+
+.header .container{width:  100%;}
+
+.header .service-text-box{display:none !important;}
+
+/*================home=======================================*/
+
+.service-section {   margin-top: 40px; }
+
+.sevice-title {  width: 100%;    margin-right: 0%;}
+
+.service-title-text { width: 100%;}
+
+.service-box { width: 100%; margin-right: 0%; margin-bottom: 20px;    padding: 20px 20px;}
+
+.sevice-title h2 { font-size: 1.523rem;  line-height: 2.2rem; margin-bottom:8px;}
+
+.service-innerbox .icon { width: 85px;   height: 85px;  float: left; margin-right: 15px;}
+
+.service-innerbox p {  width: 100%;   float: left; margin-top: 10px; line-height: 26px;  font-size: 1em;}
+
+/*=====*/
+
+.cta-section {  margin-top: 20px;    padding:30px 0px;}
+
+.cta-left {  width: 100%;}
+
+.cta-right {  width: 100%;}
+
+.cta-block {    flex-wrap: wrap;}
+
+.cta-section h2.call-no {  font-size: 32px;   line-height: 42px; margin-top: 20px;}
+
+.cta-section h3 {   font-size: 24px;    line-height: 38px;}
+/*==========*/
+
+.business-section {  padding: 60px 0px 30px;}
+
+.business-section-left {width: 100%; margin-right:0px;}
+
+.business-section-right {width: 100%;     margin-top: 30px;}
+
+.business-title h2 {font-size: 1.5rem; line-height: 2.1rem; margin-bottom:10px;}
+
+.business-title p {   line-height: 26px;font-size: 1em;}
+
+.business-title {  margin-bottom: 0px;}
+
+.accordion-business #accordion .panel-title > a {   padding: 20px 0px 3px 30px;}
+
+.accordion-business #accordion .panel-body p { font-size: 1em; line-height: 26px;}
+
+.business-item { margin-bottom: 20px;}
+
+.business-item-inner {   width: 100%;padding: 15px 15px;}
+
+.business-item .icon {  width: 58px;height: 58px;   margin-right: 10px;}
+
+.business-item h3 {  font-size: 1.1rem;  line-height: 1.7rem;  margin-bottom: 6px;  }
+
+.business-item .icon img {  width: 36px;}
+
+.business-card-content p {  line-height: 26px;font-size: 1em;}
+
+.business-item:nth-child(2n) .business-item-inner {  margin-left: 0%;}
+
+/*=====================*/
+
+.ourprojects-section {   padding: 40px 0px;}
+
+.ourprojects-title { width: 100%;}
+
+.ourprojects-title { width: 100%; margin-bottom: 10px;}
+
+.ourprojects-title-row {width: 100%;flex-wrap: wrap; margin-bottom: 20px;}
+
+.ourprojects-title h2 {  font-size: 1.5rem;  line-height: 2.2rem;}
+
+.ourprojects-section .slider-arrow {float: right;    text-align: right; width:100%;}
+
+/*=============*/
+
+.testimonial-sec {  padding: 50px 0px;}
+
+.testimonial-title-row {width: 100%;}
+
+.testimonial-title h2 { font-size: 2rem;    line-height: 2.8rem;}
+
+.testimonial-block { margin-top: 30px;}
+
+.slick-prev {   left: 15px !important;}
+
+.slick-next {   right: 15px  !important;}
+
+.testi-item {  padding: 30px 20px; min-height: unset !important; }
+
+
+/*============================*/
+.counter-block { flex-wrap: wrap;}
+
+.counter-section-left {  width: 100%;  padding: 22px 22px;     text-align: center;}
+
+.counter-section-right { width: 100%;}
+
+.counter-box { width: 33.333%;   padding: 35px 10px;}
+
+.counter-section-left:after {
+    position: absolute;
+    content: "";
+    left: 99%;
+    top: 0px;
+    background: #8f8f91;
+    width: 100%;
+    height: 100%;
+}
+
+.counter-section-left h3 {   line-height: 36px; font-weight: 400;   font-size: 22px;}
+
+.counter-box .counter {    font-size: 1.3em;}
+
+.counter-box h3 .plus {  font-size: 1em;}
+
+.counter-box h4 {  font-size: 0.9em;line-height: 22px;}
+
+.counter-box .details:before {  top: 48%;   left: 95%;}
+
+/*===================================*/
+
+.home-clients {  margin-top: 40px;   margin-bottom: 40px;}
+
+.ourclients-title-row {  width: 100%;}
+
+.ourclients-title h2 { font-size: 1.5rem;   line-height: 2.1rem;margin-top: 8px;    margin-bottom: 10px;}
+
+p {
+    font: 1em 'Roboto', sans-serif;}
+    
+.ourclients-block {   margin-top: 20px;}
+
+.ourclients-box {  width: 50%; padding:15px; border-right: 1px solid #eee !important;   border-bottom: 1px solid #eee  !important;}
+
+
+/*==========footer==============================*/
+
+.footer-area {  padding-top: 35px;}
+
+.footer-1 { width: 100%; margin-right: 0%;}
+.footer-2 { width: 100%; margin-right: 0%;}
+.footer-3 { width: 100%; margin-right: 0%;}
+.footer-4 { width: 100%; margin-right: 0%;}
+
+.footer-area .widget-title {padding-bottom: 10px;    margin-bottom: 15px; font-size: 20px;}
+
+.social-style-one { margin-top:10px;}
+
+.footer-area .widget {   margin-bottom: 30px;}
+
+.footer-2 li{ width: 50%; float:left;}
+
+.footer-3 li{ width: 50%; float:left;}
+
+.footer-area a, .footer-area p {margin-bottom: 0.7rem;}
+
+.footer-area .widget_contact_info li .content b, .footer-area .widget_contact_info li .content b a {
+    opacity: 1;
+    font-size: 14px;
+    font-weight: 400;
+}
+.footer-area .widget_contact_info li .icon {
+    font-size: 18px;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+}
+/*===========pages==============*/
+.page-banner {  margin-top: 112px;}
+
+.page-banner .banner-text {   padding: 26px 0px;}
+
+.page-banner h1 {  font-size: 1.8em;margin-bottom: 5px;}
+
+.page-banner p {font-size: 12px;}
+
+.innar-page {   margin-top: 40px;}
+
+.innar-page p {  font-size: 1em;line-height: 28px;}
+
+.aboutpage-sec1 .aboutpage-left {width: 100%;    margin-right: 0%; margin-bottom:20px;}
+
+.aboutpage-sec1 .aboutpage-right {  width: 100%;}
+
+.aboutpage-sec1 .image-box .exp-box { width: 130px;    padding: 15px 25px 15px 20px;}
+
+.aboutpage-sec1 .image-box .exp-box .title {line-height:10px;}
+
+.aboutpage-sec1 .image-box .exp-box span {   font-size: 14px;   line-height: 10px;}
+
+.about-why-section {padding: 35px 0px; margin-top: 40px;}
+
+.about-why-title h2 {  font-size: 1.6rem;   line-height: 2rem; margin-bottom:10px;}
+
+.about-why-title .arrowList li {width: 100%;float: left;}
+
+.arrowList ul li {   font-size: 1em; line-height: 26px;     padding-top: 6px;}
+
+.about-why-item {  margin-bottom: 22px;  width: 100%;    margin-right: 0%; }
+
+
+.about-why-title h5 {margin-bottom:5px;}
+
+.about-vision-mission {    margin-top: 30px;}
+
+.vision-mission-box .icon {  width: 60px;  height: 60px;    margin-right: 12px;}
+
+.vision-mission-box .icon img { width: 36px;}
+
+.text-vision-mission {  width: 83%;}
+
+.vision-mission-box {  margin-bottom: 15px;}
+
+.vision-mission-box:last-child {  margin-bottom: 0px;}
+
+
+/*=====*/
+.servicepage2-sec1 .service-left {  width: 100%;    margin-right: 0%;}
+
+.servicepage2-sec1 .service-right {  width: 100%;}
+
+.servicepage2-sec1 { margin-top: 0px;}
+
+.servicepage2-sec1 .servicetop-text h3 span {   font-size: 20px;    line-height: 31px; margin-bottom:12px;}
+
+.servicepage2-sec1 .servicetop-text h3 { font-size: 18px;   line-height: 30px; margin-bottom:0px;}
+
+
+.whypage-section {  padding: 40px 0 40px;   margin-top: 40px;}
+
+.sec-title h2 {  font-size: 36px;  line-height: 48px;}
+
+.sec-title { margin-bottom: 20px;}
+
+.whypage-section .image-column .inner-column {    padding-right: 0px;}
+
+.whypage-section h3 {  font-size: 28px;   line-height: 45px; margin-top: 15px;    margin-bottom: 32px;}
+
+.whypage-section h3 span {   font-size: 30px;}
+
+.accordion-why .panel-title {   padding: 5px 0px 10px 15px;}
+
+.accordion-why #accordion .panel-title > a {    padding: 6px 0px 6px 30px;}
+
+.accordion-why #accordion .panel-body p {  font-size: 1em;}
+
+.accordion-why .panel-default {    margin-bottom: 12px;}
+
+.whypage-shape-1 img{ width:70%;}
+
+
+.whypage-shape-2 {
+    position: absolute;
+    top: -130px;
+    left: 139px;
+    width: 3px;
+    height: 500px;
+    background-color: #ff4f47;
+    z-index: 2;
+    transform: rotate(45deg);
+}
+
+.whypage-shape-3 {
+    position: absolute;
+    top: -50px;
+    left: 179px;
+    width: 3px;
+    height: 332px;
+    background-color: #ff4f47;
+    z-index: 2;
+    transform: rotate(45deg);
+}
+
+.servicepage2-sec3 {padding: 40px 0px 40px;}
+
+.servicepage2-sec3 h2 {   font-size: 28px;    line-height: 38px; word-spacing:unset;}
+
+.service-title-box { margin-bottom: 18px; }
+
+.servicepage2-sec3-single {   padding: 11px 20px 20px;}
+
+.servicepage2-sec3-single h3 {   font-size: 18px;   margin-top: 10px;}
+
+.full-box-text { padding: 0px 25px;  margin-top: 20px;}
+
+.full-box-text h6 {  font-size: 16px;  line-height: 29px;  padding: 12px 20px;}
+
+.servicepage2-sec4-left {   padding: 30px 34px; width:100%;}
+
+.servicepage2-sec4-right-text {    display: none;}
+
+.servicepage2-sec4 { margin-top: 112px;}
+
+.servicepage2-sec3 .col-lg-4 {   margin-bottom: 20px;}
+
+.logo-portfolio-block {  margin-bottom: 20px;}
+
+/*==========*/
+.grid-item {width: 100%;}
+
+.grid {
+    text-align: center;
+}
+/*=======*/
+.headline-career {   margin-top: 20px;}
+
+.headline-career h3 {  font-size: 28px;   margin-bottom: 30px;}
+
+.career-box {  width: 100%;    margin-right: 0%; min-height: 135px;}
+
+.job-title { font-size: 16px;}
+
+.job-details a { font-size: 15px;}
+
+.job-details a i { font-size: 18px;}
+
+.career-portfolio {  margin-top: 40px;}
+
+/*=================*/
+
+.clients-box {    width: 49%;    margin-right: 2%;    margin-bottom: 15px;}
+
+.clients-box:nth-child(2n+2) { margin-right:0px;}
+
+/*======*/
+
+.blog-section-left { width: 100%;    margin-right: 0%;}
+
+.blogpage-top {  padding: 40px 0 20px;}
+
+.blog-section-left-box {padding: 14px;}
+
+.blog-section-left-box h3 {  font-size: 18px;    margin-bottom: 10px;}
+
+.blog-bottom .blog-cmt, .blog-bottom .blog-rm {  min-width: 46%;}
+
+.blog-bottom .blog-share ul li {margin-right: 9px;    font-size: 17px;}
+
+.blog-half-box-1 { width: 100%;   margin-right: 0%;}
+
+.blog-half-box-2 { width: 100%;   margin-right: 0%;}
+
+
+.blog-section-right { width: 100%;    margin-left: 0%;}
+
+/*=================*/
+
+.contact-bg h1 {  font-size: 26px;    padding-top: 40px;    margin-bottom: 8px;}
+
+.contact-bg h6 {  font-size: 15px;    line-height: 26px;    padding-bottom: 15px; width: 100%;}
+
+.contact-info-block-two .inner-box {    width: 100%;}
+.pb-28 {
+    padding-bottom: 4px !important;
+}
+
+.conatact-section {  padding: 40px 0px;}
+
+.ttm-col-bgcolor-yes { padding: 25px 25px 30px; margin-bottom:35px;}
+
+.layer-content h3 {   font-size: 30px;   line-height: 39px;    margin-bottom: 30px;}
+
+.ttm-contactform_transparent span.text-input {    margin-bottom: 12px;}
+
+.contact-w-h {   height: 240px;}
+}
+@media only screen and (max-width: 479px){
+
+/* columns */
+.one_half, .one_third, .one_fourth, .two_third, .three_fourth, .one_fifth, .onecol_forty, .onecol_sixty, .onecol_thirtyfive,
+.one_half_less, .one_third_less, .one_fourth_less, .two_third_less, .three_fourth_less, .one_fifth_less, .onecol_forty_less, .onecol_sixty_less, .onecol_thirtyfive_less {
+	position: relative;
+	margin-right: 0%;
+	float: left;
+}
+.one_full,
+.one_half,
+.one_third,
+.one_fourth,
+.one_fifth,
+.two_third,
+.three_fourth,
+.onecol_forty,
+.onecol_sixty,
+.onecol_thirtyfive,
+.one_full_less,
+.one_half_less,
+.one_third_less,
+.one_fourth_less,
+.one_fifth_less,
+.two_third_less,
+.three_fourth_less,
+.onecol_forty_less,
+.onecol_sixty_less,
+.onecol_thirtyfive_less {
+	width: 100%;
+	margin-bottom: 50px;
+}
+.last {
+	margin-right: 0 !important;
+	margin-bottom: 0 !important;
+}
+
+.container {
+	width: 300px;
+	margin: auto;
+}
+
+.logo {
+	width: 100%;
+}
+.menu_main {
+	width: 100%;
+}
+
+.menu_main_full {
+	width: 65%;
+}
+.menu_main_full.three {
+	width: 100%;
+}
+
+.menu_rlinks {
+	width: 35%;
+}
+.menu_rlinks .mrbut {
+	padding-right: 10px;
+	padding-left: 10px;
+}
+
+.menu_main.rslinks {
+	width: 75%;
+}
+
+.top_nav .container { width: 96%; margin: auto;}
+    
+.left_bar {  display: none;}
+
+.right-bar {height: 50px; width: calc(100% );}
+
+.header-cta ul{margin-bottom:0px;}
+
+.header-cta ul li {   width: 44%;    float: left; padding:0px; margin:0px; border-right: 0px solid #e1e1e140;}
+
+.header-cta ul li + li{  padding-left:2px;}
+
+.call-box strong a {   font-size: 12px;    letter-spacing: 0.3px;}
+
+.header-cta .call-box .icon img {  width: 22px; max-width:unset;}
+
+.call-box .text {  margin-left: 12px;}
+
+.call-box span { font-size: 12px;  line-height: 18px;}
+
+.top_nav {  width: 100%;  height: 50px;     overflow: hidden;}
+
+.right-bar::before {  border-top: 50px solid #df0003; border-right: 50px solid transparent;}
+
+.right-bar::after {  height: 50px;}
+
+.slidermar {
+    margin-top: 106px;
+}
+
+.ms-view, .ms-mask-frame, .ms-slide, .ms-view img{ height:200px !important; object-fit:cover; object-position:top left; }
+
+.ms-view img{ margin-top:0 !important; }
+
+.header .container{width:  100%;}
+
+.header .service-text-box{display:none !important;}
+
+/*================home=======================================*/
+
+.service-section {   margin-top: 40px; }
+
+.sevice-title {  width: 100%;    margin-right: 0%;}
+
+.service-title-text { width: 100%;}
+
+.service-box { width: 100%; margin-right: 0%; margin-bottom: 20px;    padding: 20px 20px;}
+
+.sevice-title h2 { font-size: 1.523rem;  line-height: 2.2rem; margin-bottom:8px;}
+
+.service-innerbox .icon { width: 85px;   height: 85px;  float: left; margin-right: 15px;}
+
+.service-innerbox p {  width: 100%;   float: left; margin-top: 10px; line-height: 26px;  font-size: 1em;}
+
+/*=====*/
+
+.cta-section {  margin-top: 20px;    padding:30px 0px;}
+
+.cta-left {  width: 100%;}
+
+.cta-right {  width: 100%;}
+
+.cta-block {    flex-wrap: wrap;}
+
+.cta-section h2.call-no {  font-size: 32px;   line-height: 42px; margin-top: 20px;}
+
+.cta-section h3 {   font-size: 24px;    line-height: 38px;}
+/*==========*/
+
+.business-section {  padding: 60px 0px 30px;}
+
+.business-section-left {width: 100%; margin-right:0px;}
+
+.business-section-right {width: 100%;     margin-top: 30px;}
+
+.business-title h2 {font-size: 1.5rem; line-height: 2.1rem; margin-bottom:10px;}
+
+.business-title p {   line-height: 26px;font-size: 1em;}
+
+.business-title {  margin-bottom: 0px;}
+
+.accordion-business #accordion .panel-title > a {   padding: 20px 0px 3px 30px;}
+
+.accordion-business #accordion .panel-body p { font-size: 1em; line-height: 26px;}
+
+.business-item { margin-bottom: 20px;}
+
+.business-item-inner {   width: 100%;padding: 15px 15px;}
+
+.business-item .icon {  width: 58px;height: 58px;   margin-right: 10px;}
+
+.business-item h3 {  font-size: 1.1rem;  line-height: 1.7rem;  margin-bottom: 6px;  }
+
+.business-item .icon img {  width: 36px;}
+
+.business-card-content p {  line-height: 26px;font-size: 1em;}
+
+.business-item:nth-child(2n) .business-item-inner {  margin-left: 0%;}
+
+/*=====================*/
+
+.ourprojects-section {   padding: 40px 0px;}
+
+.ourprojects-title { width: 100%;}
+
+.ourprojects-title { width: 100%; margin-bottom: 10px;}
+
+.ourprojects-title-row {width: 100%;flex-wrap: wrap; margin-bottom: 20px;}
+
+.ourprojects-title h2 {  font-size: 1.5rem;  line-height: 2.2rem;}
+
+.ourprojects-section .slider-arrow {float: right;    text-align: right; width:100%;}
+
+/*=============*/
+
+.testimonial-sec {  padding: 50px 0px;}
+
+.testimonial-title-row {width: 100%;}
+
+.testimonial-title h2 { font-size: 2rem;    line-height: 2.8rem;}
+
+.testimonial-block { margin-top: 30px;}
+
+.slick-prev {   left: 15px !important;}
+
+.slick-next {   right: 15px  !important;}
+
+.testi-item {  padding: 30px 20px; min-height: unset !important; }
+
+
+/*============================*/
+.counter-block { flex-wrap: wrap;}
+
+.counter-section-left {  width: 100%;  padding: 22px 22px;     text-align: center;}
+
+.counter-section-right { width: 100%;}
+
+.counter-box { width: 33.333%;   padding: 35px 10px;}
+
+.counter-section-left:after {
+    position: absolute;
+    content: "";
+    left: 99%;
+    top: 0px;
+    background: #8f8f91;
+    width: 100%;
+    height: 100%;
+}
+
+.counter-section-left h3 {   line-height: 36px; font-weight: 400;   font-size: 22px;}
+
+.counter-box .counter {    font-size: 1.3em;}
+
+.counter-box h3 .plus {  font-size: 1em;}
+
+.counter-box h4 {  font-size: 0.9em;line-height: 22px;}
+
+.counter-box .details:before {  top: 48%;   left: 95%;}
+
+/*===================================*/
+
+.home-clients {  margin-top: 40px;   margin-bottom: 40px;}
+
+.ourclients-title-row {  width: 100%;}
+
+.ourclients-title h2 { font-size: 1.5rem;   line-height: 2.1rem;margin-top: 8px;    margin-bottom: 10px;}
+
+p {
+    font: 1em 'Roboto', sans-serif;}
+    
+.ourclients-block {   margin-top: 20px;}
+
+.ourclients-box {  width: 50%; padding:15px; border-right: 1px solid #eee !important;   border-bottom: 1px solid #eee  !important;}
+
+
+/*==========footer==============================*/
+
+.footer-area {  padding-top: 35px;}
+
+.footer-1 { width: 100%; margin-right: 0%;}
+.footer-2 { width: 100%; margin-right: 0%;}
+.footer-3 { width: 100%; margin-right: 0%;}
+.footer-4 { width: 100%; margin-right: 0%;}
+
+.footer-area .widget-title {padding-bottom: 10px;    margin-bottom: 15px; font-size: 20px;}
+
+.social-style-one { margin-top:10px;}
+
+.footer-area .widget {   margin-bottom: 30px;}
+
+.footer-2 li{ width: 50%; float:left;}
+
+.footer-3 li{ width: 100%; float:left;}
+
+.footer-area a, .footer-area p {margin-bottom: 0.7rem;}
+
+.footer-area .widget_contact_info li .content b, .footer-area .widget_contact_info li .content b a {
+    opacity: 1;
+    font-size: 14px;
+    font-weight: 400;
+}
+.footer-area .widget_contact_info li .icon {
+    font-size: 18px;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+}
+.contact-phone li {
+    width: 100%;
+    float: left;
+    margin-right: 0%;
+}
+/*===========pages==============*/
+.page-banner {  margin-top: 112px;}
+
+.page-banner .banner-text {   padding: 26px 0px;}
+
+.page-banner h1 {  font-size: 1.8em;margin-bottom: 5px;}
+
+.page-banner p {font-size: 12px;}
+
+.innar-page {   margin-top: 40px;}
+
+.innar-page p {  font-size: 1em;line-height: 28px;}
+
+.aboutpage-sec1 .aboutpage-left {width: 100%;    margin-right: 0%; margin-bottom:20px;}
+
+.aboutpage-sec1 .aboutpage-right {  width: 100%;}
+
+.aboutpage-sec1 .image-box .exp-box { width: 130px;    padding: 15px 25px 15px 20px;}
+
+.aboutpage-sec1 .image-box .exp-box .title {line-height:10px;}
+
+.aboutpage-sec1 .image-box .exp-box span {   font-size: 14px;   line-height: 10px;}
+
+.about-why-section {padding: 35px 0px; margin-top: 40px;}
+
+.about-why-title h2 {  font-size: 1.6rem;   line-height: 2rem; margin-bottom:10px;}
+
+.about-why-title .arrowList li {width: 100%;float: left;}
+
+.arrowList ul li {   font-size: 1em; line-height: 26px;     padding-top: 6px;}
+
+.about-why-item {  margin-bottom: 22px;  width: 100%;    margin-right: 0%; }
+
+
+.about-why-title h5 {margin-bottom:5px;}
+
+.about-vision-mission {    margin-top: 30px;}
+
+.vision-mission-box .icon {  width: 60px;  height: 60px;    margin-right: 12px;}
+
+.vision-mission-box .icon img { width: 36px;}
+
+.text-vision-mission {  width: 83%;}
+
+.vision-mission-box {  margin-bottom: 15px;}
+
+.vision-mission-box:last-child {  margin-bottom: 0px;}
+
+
+/*=====*/
+.servicepage2-sec1 .service-left {  width: 100%;    margin-right: 0%;}
+
+.servicepage2-sec1 .service-right {  width: 100%;}
+
+.servicepage2-sec1 { margin-top: 0px;}
+
+.servicepage2-sec1 .servicetop-text h3 span {   font-size: 20px;    line-height: 31px; margin-bottom:12px;}
+
+.servicepage2-sec1 .servicetop-text h3 { font-size: 18px;   line-height: 30px; margin-bottom:0px;}
+
+
+.whypage-section {  padding: 40px 0 40px;   margin-top: 40px;}
+
+.sec-title h2 {  font-size: 36px;  line-height: 48px;}
+
+.sec-title { margin-bottom: 20px;}
+
+.whypage-section .image-column .inner-column {    padding-right: 0px;}
+
+.whypage-section h3 {  font-size: 28px;   line-height: 45px; margin-top: 15px;    margin-bottom: 32px;}
+
+.whypage-section h3 span {   font-size: 30px;}
+
+.accordion-why .panel-title {   padding: 5px 0px 10px 15px;}
+
+.accordion-why #accordion .panel-title > a {    padding: 6px 0px 6px 30px;}
+
+.accordion-why #accordion .panel-body p {  font-size: 1em;}
+
+.accordion-why .panel-default {    margin-bottom: 12px;}
+
+.whypage-shape-1 img{ width:70%;}
+
+
+.whypage-shape-2 {
+    position: absolute;
+    top: -130px;
+    left: 139px;
+    width: 3px;
+    height: 500px;
+    background-color: #ff4f47;
+    z-index: 2;
+    transform: rotate(45deg);
+}
+
+.whypage-shape-3 {
+    position: absolute;
+    top: -50px;
+    left: 179px;
+    width: 3px;
+    height: 332px;
+    background-color: #ff4f47;
+    z-index: 2;
+    transform: rotate(45deg);
+}
+
+.servicepage2-sec3 {padding: 40px 0px 40px;}
+
+.servicepage2-sec3 h2 {   font-size: 28px;    line-height: 38px; word-spacing:unset;}
+
+.service-title-box { margin-bottom: 18px; }
+
+.servicepage2-sec3-single {   padding: 11px 20px 20px;}
+
+.servicepage2-sec3-single h3 {   font-size: 18px;   margin-top: 10px;}
+
+.full-box-text { padding: 0px 25px;  margin-top: 20px;}
+
+.full-box-text h6 {  font-size: 16px;  line-height: 29px;  padding: 12px 20px;}
+
+.servicepage2-sec4-left {   padding: 30px 34px; width:100%;}
+
+.servicepage2-sec4-right-text {    display: none;}
+
+.servicepage2-sec4 { margin-top: 112px;}
+
+.servicepage2-sec3 .col-lg-4 {   margin-bottom: 20px;}
+
+.logo-portfolio-block {  margin-bottom: 20px;}
+
+/*==========*/
+.grid-item {width: 100%;}
+
+.grid {
+    text-align: center;
+}
+/*=======*/
+.headline-career {   margin-top: 20px;}
+
+.headline-career h3 {  font-size: 28px;   margin-bottom: 30px;}
+
+.career-box {  width: 100%;    margin-right: 0%; min-height: 135px;}
+
+.job-title { font-size: 16px;}
+
+.job-details a { font-size: 15px;}
+
+.job-details a i { font-size: 18px;}
+
+.career-portfolio {  margin-top: 40px;}
+
+/*=================*/
+
+.clients-box {    width: 49%;    margin-right: 2%;    margin-bottom: 15px;}
+
+.clients-box:nth-child(2n+2) { margin-right:0px;}
+
+/*======*/
+
+.blog-section-left { width: 100%;    margin-right: 0%;}
+
+.blogpage-top {  padding: 40px 0 20px;}
+
+.blog-section-left-box {padding: 14px;}
+
+.blog-section-left-box h3 {  font-size: 18px;    margin-bottom: 10px;}
+
+.blog-bottom .blog-cmt, .blog-bottom .blog-rm {  min-width: 46%;}
+
+.blog-bottom .blog-share ul li {margin-right: 9px;    font-size: 17px;}
+
+.blog-half-box-1 { width: 100%;   margin-right: 0%;}
+
+.blog-half-box-2 { width: 100%;   margin-right: 0%;}
+
+
+.blog-section-right { width: 100%;    margin-left: 0%;}
+
+/*=================*/
+
+.contact-bg h1 {  font-size: 26px;    padding-top: 40px;    margin-bottom: 8px;}
+
+.contact-bg h6 {  font-size: 15px;    line-height: 26px;    padding-bottom: 15px; width: 100%;}
+
+.contact-info-block-two .inner-box {    width: 100%; padding-left: 85px;}
+.pb-28 {
+    padding-bottom: 4px !important;
+}
+
+.conatact-section {  padding: 40px 0px;}
+
+.ttm-col-bgcolor-yes { padding: 25px 25px 30px; margin-bottom:35px;}
+
+.layer-content h3 {   font-size: 30px;   line-height: 39px;    margin-bottom: 30px;}
+
+.ttm-contactform_transparent span.text-input {    margin-bottom: 12px;}
+
+.contact-w-h {   height: 240px;}
+
+.whatsapp-btn{padding-top:50%; padding-left:0%;}
+}
